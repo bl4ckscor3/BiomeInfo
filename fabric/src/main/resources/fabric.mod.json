@@ -24,7 +24,7 @@
         "fabric-api": "*",
         "minecraft": ">=${minecraft_version}",
         "java": ">=${java_version}",
-        "forgeconfigapiport": ">=${fcap_version}"
+        "forgeconfigapiport": "*"
     },
     "custom": {
         "modmenu:clientsideOnly": true
