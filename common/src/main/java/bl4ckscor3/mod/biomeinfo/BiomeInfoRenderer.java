@@ -140,7 +140,7 @@ public class BiomeInfoRenderer {
 	}
 
 	private static boolean hideBecauseOfF1(Minecraft mc) {
-		return mc.options.hideGui && Configuration.hideWithUI();
+		return mc.gui.hud.isHidden() && Configuration.hideWithUI();
 	}
 
 	private static boolean hideBecauseOfF3(Minecraft mc) {
@@ -148,13 +148,6 @@ public class BiomeInfoRenderer {
 	}
 
 	private static String snakeCaseToEnglish(String biomePath) {
-		String[] words = biomePath.split("_");
-		StringBuilder formatted = new StringBuilder();
-
-		for (String word : words) {
-			formatted.append(StringUtils.capitalize(word)).append(" ");
-		}
-
-		return formatted.toString().trim();
+		return StringUtils.capitalize(biomePath.replace("_", " "));
 	}
 }
