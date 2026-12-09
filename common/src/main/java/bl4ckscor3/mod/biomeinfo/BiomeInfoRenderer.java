@@ -52,7 +52,7 @@ public class BiomeInfoRenderer {
 		}
 	}
 
-	public static void renderBiomeInfo(GuiGraphicsExtractor guiGraphics, DeltaTracker deltaTracker) {
+	public static void renderBiomeInfo(GuiGraphicsExtractor guiGraphics) {
 		if (Configuration.enabled()) {
 			Minecraft mc = Minecraft.getInstance();
 

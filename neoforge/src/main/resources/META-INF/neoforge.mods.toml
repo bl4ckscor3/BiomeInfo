@@ -7,7 +7,7 @@ issueTrackerURL="https://github.com/bl4ckscor3/BiomeInfo/issues"
     displayName="${mod_name}"
     description='''${description}'''
     displayURL="https://www.curseforge.com/minecraft/mc-mods/biomeinfo"
-    logoFile="assets/${mod_id}/icon.png"
+    iconFile="assets/${mod_id}/icon.png"
     authors="${mod_author}"
 
 [[dependencies.${mod_id}]]
