@@ -8,7 +8,6 @@ import org.joml.Matrix3x2fStack;
 
 import com.mojang.blaze3d.platform.Window;
 
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.core.BlockPos;
@@ -52,7 +51,7 @@ public class BiomeInfoRenderer {
 		}
 	}
 
-	public static void renderBiomeInfo(GuiGraphicsExtractor guiGraphics, DeltaTracker deltaTracker) {
+	public static void renderBiomeInfo(GuiGraphicsExtractor guiGraphics) {
 		if (Configuration.enabled()) {
 			Minecraft mc = Minecraft.getInstance();
 

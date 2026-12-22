@@ -12,10 +12,10 @@ import net.neoforged.fml.loading.FMLLoader;
 import net.neoforged.fml.loading.moddiscovery.ModInfo;
 import net.neoforged.neoforge.client.event.AddClientReloadListenersEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
-import net.neoforged.neoforge.client.event.RegisterGuiLayersEvent;
+import net.neoforged.neoforge.client.event.RegisterHudLayersEvent;
 import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
-import net.neoforged.neoforge.client.gui.VanillaGuiLayers;
+import net.neoforged.neoforge.client.gui.VanillaHudLayers;
 
 @Mod(BiomeInfo.MODID)
 @EventBusSubscriber
@@ -37,8 +37,8 @@ public class NeoEntrypoint implements Platform {
 	}
 
 	@SubscribeEvent
-	public static void onRegisterGuiLayers(RegisterGuiLayersEvent event) {
-		event.registerAbove(VanillaGuiLayers.TITLE, BiomeInfo.OVERLAY_ID, BiomeInfoRenderer::renderBiomeInfo);
+	public static void onRegisterGuiLayers(RegisterHudLayersEvent event) {
+		event.registerAbove(VanillaHudLayers.TITLE, BiomeInfo.OVERLAY_ID, BiomeInfoRenderer::renderBiomeInfo);
 	}
 
 	@SubscribeEvent
